@@ -1,0 +1,374 @@
+--- open 16:34:00
+16:34:00 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:00 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:00 FAILED
+16:34:05 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:05 [knx]   DRV port up @ 19200 baud 8E1
+16:34:05 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:05 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:05 FAILED
+16:34:10 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:10 [knx]   DRV port up @ 19200 baud 8E1
+16:34:10 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:10 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:10 FAILED
+16:34:15 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:15 [knx]   DRV port up @ 19200 baud 8E1
+16:34:15 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:15 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:15 FAILED
+16:34:20 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:20 [knx]   DRV port up @ 19200 baud 8E1
+16:34:20 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:20 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:20 FAILED
+16:34:25 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:25 [knx]   DRV port up @ 19200 baud 8E1
+16:34:25 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:25 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:25 FAILED
+16:34:30 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:30 [knx]   DRV port up @ 19200 baud 8E1
+16:34:30 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:30 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:30 FAILED
+16:34:35 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:35 [knx]   DRV port up @ 19200 baud 8E1
+16:34:35 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:35 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:35 FAILED
+16:34:40 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:40 [knx]   DRV port up @ 19200 baud 8E1
+16:34:40 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:40 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:40 FAILED
+16:34:45 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:45 [knx]   DRV port up @ 19200 baud 8E1
+16:34:45 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:45 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:45 FAILED
+16:34:50 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:34:50 [knx]   DRV port up @ 19200 baud 8E1
+16:34:50 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:34:50 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:34:50 FAILED
+--- open 16:38:01
+16:38:02 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:02 [knx]   DRV port up @ 19200 baud 8E1
+16:38:02 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:02 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:02 FAILED
+16:38:07 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:07 [knx]   DRV port up @ 19200 baud 8E1
+16:38:07 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:07 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:07 FAILED
+16:38:12 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:12 [knx]   DRV port up @ 19200 baud 8E1
+16:38:12 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:12 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:12 FAILED
+16:38:17 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:17 [knx]   DRV port up @ 19200 baud 8E1
+16:38:17 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:17 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:17 FAILED
+16:38:22 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:22 [knx]   DRV port up @ 19200 baud 8E1
+16:38:22 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:22 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:22 FAILED
+16:38:27 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:27 [knx]   DRV port up @ 19200 baud 8E1
+16:38:27 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:27 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:27 FAILED
+16:38:32 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:32 [knx]   DRV port up @ 19200 baud 8E1
+16:38:32 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:32 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:32 FAILED
+16:38:37 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:38:37 [knx]   DRV port up @ 19200 baud 8E1
+16:38:37 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:38:37 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:38:37 FAILED
+--- open 16:42:29
+16:42:32 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:32 [knx]   DRV port up @ 19200 baud 8E1
+16:42:32 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:32 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:32 FAILED
+16:42:37 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:37 [knx]   DRV port up @ 19200 baud 8E1
+16:42:37 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:37 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:37 FAILED
+16:42:42 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:42 [knx]   DRV port up @ 19200 baud 8E1
+16:42:42 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:42 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:42 FAILED
+16:42:47 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:47 [knx]   DRV port up @ 19200 baud 8E1
+16:42:47 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:47 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:47 FAILED
+16:42:52 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:52 [knx]   DRV port up @ 19200 baud 8E1
+16:42:52 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:52 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:52 FAILED
+16:42:57 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:42:57 [knx]   DRV port up @ 19200 baud 8E1
+16:42:57 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:42:57 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:42:57 FAILED
+16:43:02 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:02 [knx]   DRV port up @ 19200 baud 8E1
+16:43:02 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:02 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:02 FAILED
+--- open 16:43:06
+16:43:06 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:06 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:06 FAILED
+16:43:10 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:10 [knx]   DRV port up @ 19200 baud 8E1
+16:43:10 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:10 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:10 FAILED
+16:43:15 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:15 [knx]   DRV port up @ 19200 baud 8E1
+16:43:15 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:15 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:15 FAILED
+16:43:20 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:20 [knx]   DRV port up @ 19200 baud 8E1
+16:43:20 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:20 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:20 FAILED
+--- open 16:43:26
+16:43:26 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:26 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:26 FAILED
+16:43:30 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:30 [knx]   DRV port up @ 19200 baud 8E1
+16:43:30 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:30 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:30 FAILED
+16:43:35 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:35 [knx]   DRV port up @ 19200 baud 8E1
+16:43:35 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:35 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:35 FAILED
+16:43:40 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:40 [knx]   DRV port up @ 19200 baud 8E1
+16:43:40 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:40 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:40 FAILED
+16:43:45 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:45 [knx]   DRV port up @ 19200 baud 8E1
+16:43:45 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:45 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:45 FAILED
+16:43:50 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:50 [knx]   DRV port up @ 19200 baud 8E1
+16:43:50 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:50 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:50 FAILED
+16:43:55 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:43:55 [knx]   DRV port up @ 19200 baud 8E1
+16:43:55 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:43:55 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:43:55 FAILED
+--- open 16:44:00
+16:44:00 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:00 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:00 FAILED
+16:44:04 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:04 [knx]   DRV port up @ 19200 baud 8E1
+16:44:05 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:05 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:05 FAILED
+16:44:09 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:09 [knx]   DRV port up @ 19200 baud 8E1
+16:44:10 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:10 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:10 FAILED
+16:44:14 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:14 [knx]   DRV port up @ 19200 baud 8E1
+16:44:15 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:15 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:15 FAILED
+16:44:19 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:19 [knx]   DRV port up @ 19200 baud 8E1
+16:44:20 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:20 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:20 FAILED
+16:44:24 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:24 [knx]   DRV port up @ 19200 baud 8E1
+16:44:25 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:25 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:25 FAILED
+16:44:29 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:29 [knx]   DRV port up @ 19200 baud 8E1
+16:44:30 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:30 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:30 FAILED
+16:44:34 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:34 [knx]   DRV port up @ 19200 baud 8E1
+16:44:35 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:35 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:35 FAILED
+16:44:39 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:39 [knx]   DRV port up @ 19200 baud 8E1
+16:44:40 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:40 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:40 FAILED
+16:44:44 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:44 [knx]   DRV port up @ 19200 baud 8E1
+16:44:45 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:45 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:45 FAILED
+16:44:49 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:49 [knx]   DRV port up @ 19200 baud 8E1
+16:44:50 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:50 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:50 FAILED
+16:44:54 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:54 [knx]   DRV port up @ 19200 baud 8E1
+16:44:55 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:44:55 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:44:55 FAILED
+16:44:59 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:44:59 [knx]   DRV port up @ 19200 baud 8E1
+16:44:59 [knx]   DRV ncn5130 sysstat 0x3B: v20v LOW vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:44:59 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:44:59 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:44:59 [knx] start ok: NCN5130, 1.1.5
+16:44:59 ok
+16:45:04 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:45:04 [knx]   DRV port up @ 19200 baud 8E1
+16:45:04 [knx]   DRV ncn5130 sysstat 0x3B: v20v LOW vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:45:04 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:45:04 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:45:04 [knx] start ok: NCN5130, 1.1.5
+16:45:04 ok
+--- open 16:47:31
+16:47:31 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:47:31 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:47:31 FAILED
+16:47:35 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:47:35 [knx]   DRV port up @ 19200 baud 8E1
+16:47:35 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:47:35 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:47:35 FAILED
+16:47:40 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:47:40 [knx]   DRV port up @ 19200 baud 8E1
+16:47:40 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:47:40 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:47:40 FAILED
+16:47:45 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:47:45 [knx]   DRV port up @ 19200 baud 8E1
+16:47:45 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:47:45 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:47:45 FAILED
+16:47:50 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:47:50 [knx]   DRV port up @ 19200 baud 8E1
+16:47:50 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:47:50 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:47:50 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:47:50 [knx] start ok: NCN5130, 1.1.5
+16:47:50 ok
+16:47:55 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:47:55 [knx]   DRV port up @ 19200 baud 8E1
+16:47:55 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:47:55 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:47:55 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:47:55 [knx] start ok: NCN5130, 1.1.5
+16:47:55 ok
+16:48:00 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:00 [knx]   DRV port up @ 19200 baud 8E1
+16:48:00 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:48:00 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:00 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:00 [knx] start ok: NCN5130, 1.1.5
+16:48:00 ok
+16:48:05 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:05 [knx]   DRV port up @ 19200 baud 8E1
+16:48:05 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:48:05 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:05 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:05 [knx] start ok: NCN5130, 1.1.5
+16:48:05 ok
+16:48:10 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:10 [knx]   DRV port up @ 19200 baud 8E1
+16:48:10 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:48:10 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:10 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:10 [knx] start ok: NCN5130, 1.1.5
+16:48:10 ok
+16:48:15 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:15 [knx]   DRV port up @ 19200 baud 8E1
+16:48:15 [knx]   DRV ncn5130 sysstat 0xFB: v20v ok vdd2 ok vbus ok vfilt ok xtal ok, mode normal
+16:48:15 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:15 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:15 [knx] start ok: NCN5130, 1.1.5
+16:48:15 ok
+16:48:20 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:20 [knx]   DRV port up @ 19200 baud 8E1
+16:48:20 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:48:20 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:48:20 FAILED
+--- open 16:48:23
+16:48:23 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:48:23 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:48:23 FAILED
+16:48:28 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:28 [knx]   DRV port up @ 19200 baud 8E1
+16:48:28 [knx]   DRV ncn5130 begin failed at reset (state 0xFF)
+16:48:28 [knx] ! start failed at reset (NCN5130): no answer, check wiring (RX/TX), bus voltage and the chip choice
+16:48:28 FAILED
+16:48:33 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:33 [knx]   DRV port up @ 19200 baud 8E1
+16:48:33 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:33 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:33 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:33 [knx] start ok: NCN5130, 1.1.5
+16:48:33 ok
+16:48:38 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:38 [knx]   DRV port up @ 19200 baud 8E1
+16:48:38 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:38 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:38 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:38 [knx] start ok: NCN5130, 1.1.5
+16:48:38 ok
+16:48:43 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:43 [knx]   DRV port up @ 19200 baud 8E1
+16:48:43 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:43 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:43 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:43 [knx] start ok: NCN5130, 1.1.5
+16:48:43 ok
+16:48:48 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:48 [knx]   DRV port up @ 19200 baud 8E1
+16:48:48 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:48 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:48 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:48 [knx] start ok: NCN5130, 1.1.5
+16:48:48 ok
+16:48:53 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:53 [knx]   DRV port up @ 19200 baud 8E1
+16:48:53 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:53 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:53 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:53 [knx] start ok: NCN5130, 1.1.5
+16:48:53 ok
+16:48:58 begin: [knx] ===== START NCN5130, 1.1.5 =====================================
+16:48:58 [knx]   DRV port up @ 19200 baud 8E1
+16:48:58 [knx]   DRV ncn5130 sysstat 0xBB: v20v ok vdd2 LOW vbus ok vfilt ok xtal ok, mode normal
+16:48:58 [knx]   DRV ncn5130 address 1.1.5 confirmed, configure 0x21 (auto-ack on)
+16:48:58 [knx]   DRV ncn5130 begin: ok, state 0x07
+16:48:58 [knx] start ok: NCN5130, 1.1.5
+16:48:58 ok
