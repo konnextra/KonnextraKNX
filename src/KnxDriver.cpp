@@ -189,6 +189,22 @@ bool KnxDriver::bringUp(const char* phase) {
 			KnxTransceiverProtocol::autoAcknowledgeActive(bringUpSm.configureByte()) ? "on" : "OFF");
 	}
 
+	// A host's boot messages on the NCN5130's RXD can rewrite its analog control registers and
+	// switch DC2 off; a U_Reset does not undo that (bench, 01.12.2026). Writing the reset values
+	// costs four bytes, so do it on every bring-up rather than read first: a register read's
+	// answer is a bare byte that a bus frame could impersonate.
+	if (ncn && bringUpSm.succeeded()) {
+		uint8_t restore[KnxTransceiverProtocol::NCN5130_RESTORE_ANALOG_LEN];
+		sendCommand(restore, KnxTransceiverProtocol::buildRestoreAnalogRegisters(restore));
+		const uint8_t status = bringUpSm.systemStatusByte();
+		if (status != 0 && !KnxTransceiverProtocol::decodeSystemStatus(status).vdd2) {
+			KnxDebug::problem("NCN5130 reported its DC2 output low (sysstat 0x%02X), analog registers "
+				"restored: is TX on a pin the board prints boot messages on?", (unsigned)status);
+		} else {
+			KnxDebug::log("DRV ncn5130 analog registers set to reset values");
+		}
+	}
+
 	// "begin" -> "start", "recover" -> "restart"; the result line names chip and address.
 	const char* what = strcmp(phase, "begin") == 0 ? "start"
 	                 : strcmp(phase, "recover") == 0 ? "restart" : "reset";

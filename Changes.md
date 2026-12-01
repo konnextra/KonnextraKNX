@@ -55,3 +55,9 @@ reader is actually scanning for.
   Bluetooth serial).
 - The debug output's wording and layout changed completely; anything that parsed the old
   `[knx]` lines needs updating.
+- On the NCN5130, `begin()` now writes the chip's analog control registers back to their default
+  values. An ESP32 prints its boot messages on its console TX pin at every reset; wired to the
+  BCU's RXD, they can switch off the BCU's 5 V output (it then showed 12 V instead). If the chip
+  reports its 5 V output low at start-up, Basic logging prints a `!` line saying so. **Do not use
+  the console TX pin for KNX TX** — on the XIAO ESP32-C6 that is D6; use D10. The BenchTest
+  example now uses `setPins(D7, D10)`: move the TX wire if your board has it on D6.

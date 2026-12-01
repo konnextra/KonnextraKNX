@@ -132,38 +132,33 @@ build); `PLATFORMIO_SRC_DIR=examples/BenchTest pio run` builds the firmware.
 | Signal | Pin | Direction |
 |---|---|---|
 | KNX UART RX | **D7** | IN |
-| KNX UART TX | **D6** | OUT |
+| KNX UART TX | **D10** | OUT — **never D6**, see below |
 | NeoPixel data | D3 | OUT |
 | I2C SDA | SDA | Shared: MPR121, SSD1306, SHTC3 |
 | I2C SCL | SCL | Shared bus |
 
-**RX/TX in that table were the wrong way round until the port injection landed**, and the
-correction is counter-intuitive enough to be worth the paragraph. The old bring-up read
-`uart.begin(baud, SERIAL_8E1, txPin, rxPin)` with `rxPin = D6, txPin = D7`, while the ESP32
-signature is `begin(baud, config, rxPin, txPin)` — the two were passed swapped. Since that
-code was hardware-verified, the configuration that actually works is **ESP32 RX = D7, TX = D6**,
-and it is the misleading member names, not the wiring, that were wrong. `examples/BenchTest/BenchTest.ino`
-reproduces it with `knxPort.setPins(D7, D6)`; do not "correct" that to `(D6, D7)`.
+**KNX TX must not be on D6.** D6 is GPIO16, this board's UART0 TX
+(`variants/XIAO_ESP32C6/pins_arduino.h`: `TX = 16`, `D6 = 16`), and the ROM prints its boot log
+there on every reset, before any sketch code runs. A capture shows it as a 35-byte burst of
+wrong-baud traffic at 19200 8E1. On the NCN5130 that burst is not harmless: `U_IntRegWr` is a
+single byte 0x28–0x2F plus any data byte, and on the bench (01.12.2026, see
+`.agents/bench/2026-12-01-ncn5130-boot-log-registers.md`) it rewrote AnaCtrl0 to `0xD3` (DC2EN
+= 0) and AnaCtrl1 to `0x14`. The chip then reported VDD2 low, BCU 5V-OUT read 12 V (also under a
+1 kΩ load), and a XIAO powered from that output sat at ~2.6 V in a reset loop. `U_Reset` does not
+clear it; one minute without bus power or writing `0x74`/`0x60` back does. With TX on D10 (or the
+host powered from 3V3) it never occurred.
 
-**D6 is also this board's default UART0 TX**, which means the ROM bootloader talks on the KNX
-line. `variants/XIAO_ESP32C6/pins_arduino.h` defines `TX = 16` and `D6 = 16` — the same pin. A
-UART capture of a boot shows a 35-byte burst at 19200 8E1 roughly three seconds before the
-`U_Reset.req`, which is consistent in both size and timing with the ROM banner going out at
-115200 (35 bytes read at 19200 ≈ 200 bytes sent at 115200; the three seconds are the
-`while (!Serial && millis() < 3000)` in `examples/BenchTest/BenchTest.ino`). So on every reset the transceiver is
-fed a burst of wrong-baud traffic before the driver ever opens the port. Most of it dies on
-framing and parity errors, but nothing guarantees all of it does — a stray `0x28` consumes the
-next two bytes as an address, and a `0x80|i` pattern could start a transmission.
-
-This is inferred from the capture, not proven: to confirm it, sniff D6 at **115200 8N1**
-instead and look for readable `ESP-ROM:esp32c6` / `rst:0x1` text. The negative control has
-been run and the explanation survived it — a classic ESP32, whose KNX line is UART1 on GPIO
-26/27 and therefore nowhere near the console on GPIO 1/3, produced no such burst at all. It is filed as a known trait
-rather than a bug because the rig was hardware-verified with it happening, so the ATTiny
-evidently tolerates it. The only reliable fix is moving the KNX UART to other GPIOs, which the
-soldered bench rig cannot do; disabling the ROM log needs a one-way eFuse and is not worth it.
-**The other boards do not have this problem** — on the Nucleo, UNO R4 and Pico `Serial1` is a
-separate UART from the console, so the C6 is the exception here, not the pattern.
+The earlier rule here — "D6 is a known trait, the ATTiny tolerates it, do not correct
+`setPins(D7, D6)`" — came from the TP-UART2/ATTiny rig and is withdrawn. The RX = D7 part of it
+still holds: the old bring-up passed `rxPin = D6, txPin = D7` into an `(rx, tx)` signature, so
+the misleading names were swapped, not the wiring. `examples/BenchTest/BenchTest.ino` and
+`extras/bench/TestBoard/TestBoard.ino` now use `setPins(D7, D10)`; a rig still wired with TX on
+D6 must move that wire. Since then the NCN5130 bring-up writes the analog registers back to
+their reset values (`KnxTransceiverProtocol::buildRestoreAnalogRegisters()`), which repairs the
+chip but cannot help a host that is itself powered from the DC2 output it switched off.
+Disabling the ROM log needs a one-way eFuse and is not worth it. **The other boards do not have
+this problem** where `Serial1` is a separate UART from the console (Nucleo, UNO R4, Pico); on
+any ESP32, keep KNX TX off the console pin.
 
 The KNX pins are **no longer wired into the library**. `KnxDriver` is handed a port it does
 not construct, so the pin columns above describe this board's wiring, not a library constant.

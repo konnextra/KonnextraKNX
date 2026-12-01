@@ -1,6 +1,6 @@
 # STATUS
 
-Lebender Stand. Am Ende jeder Session aktualisieren. Letzte Aktualisierung: **24.11.2026**.
+Lebender Stand. Am Ende jeder Session aktualisieren. Letzte Aktualisierung: **01.12.2026**.
 
 ## First in the next session
 
@@ -9,13 +9,20 @@ Arbeitsstand: Branch **`feature/ncn5130`** (gepusht). Senden **und** Empfangen �
 sind auf Hardware bestätigt, auch gegen xknx (57/57) — siehe
 [`bench/2026-11-22-ncn5130-test2-rx.md`](bench/2026-11-22-ncn5130-test2-rx.md).
 
-**Zuerst (Florian, 24.11. abends):**
-- **Testplatine ohne USB prüfen** (nur vom Bus versorgt, BCU 5 V → XIAO 5V/VBUS): Florian kam das
-  Verhalten „komisch“ vor. Erst fragen, was genau zu sehen war; dann messen, nicht raten.
-  Vermutungen, ungeprüft: 5-V-Budget/Einbruch beim Anlauf; `Serial`-Ausgabe ohne USB-Host
-  (`setTxTimeoutMs(0)` ist gesetzt); `begin()` scheitert beim gemeinsamen Hochlaufen (Sketch
-  versucht es alle 5 s neu); XIAO bootet durch den Bus neu. Ohne USB gibt es kein Log →
-  LEDs als Anzeige nutzen oder `setDebugOutputPort()` auf einen freien UART (D10) legen.
+**Zuerst (Stand 01.12.):**
+- **Hardware-Test der neuen `begin()`-Registerwiederherstellung** (PR #1, gemergt): Florian hat sie
+  bis dahin als funktionierend angenommen, **auf Hardware bestätigt ist sie nicht**. Aufbau: XIAO an
+  USB, GND, TX absichtlich auf **D6** → BCU Pin 5, Pin 6 → D7; mehrmals RESET. Erwartet: Pin 1
+  bleibt 5 V bzw. springt sofort zurück, im Log `! NCN5130 reported its DC2 output low …`, sobald
+  der Boot-Log getroffen hat. Sketch: `extras/bench/NcnRegDump` zum Gegenlesen der Register.
+- **Testplatine umlöten:** KNX-TX von D6 auf **D10** (`TestBoard.ino` ist schon umgestellt).
+- **Meldung an Vincent (Florian):** Boot-Müll auf RXD schreibt AnaCtrl0/1 (`U_IntRegWr` = 0x28–0x2F
+  + 1 Byte), bei DC2EN = 0 liegen an 5V-OUT **12 V unter 1 kΩ Last** (vom Datenblatt nicht
+  erklärt, Frage an onsemi), Überspannungsschutz an 5V-OUT erwägen.
+- Erledigt 27.11.–01.12.: „Testplatine ohne USB“ — Ursache war KNX-TX auf D6 (GPIO16 = UART0 TX,
+  ROM-Boot-Log) plus Versorgung aus DC2. Protokoll:
+  [`bench/2026-12-01-ncn5130-boot-log-registers.md`](bench/2026-12-01-ncn5130-boot-log-registers.md).
+  Die alte BCU war vermutlich nicht defekt. Ein XIAO ging durch einen Messunfall kaputt.
 - **Status-GA:** Florian trägt „Status Schalten“ → 0/3/0 in der ETS wieder ein; danach muss das
   Log `[led] … (status 0/3/0)` zeigen (damit ist auch Punkt 2 erledigt).
 
@@ -49,10 +56,11 @@ Mit Florian festgelegte Belegung — Sketch und Test 3 darauf aufbauen:
 | D2 | 2 | LED 1 (Lampe 1), 220 Ω gegen GND (47 Ω falls InGaN-Grün ~3 V) |
 | D3 | 21 | Taster 1 gegen GND, `INPUT_PULLUP` |
 | D4 / D5 | 22 / 23 | I2C SDA / SCL — **frei halten** |
-| D6 / D7 | 16 / 17 | KNX TX / RX (`setPins(D7, D6)`) |
+| D6 | 16 | **nicht für KNX-TX** (UART0 TX, ROM-Boot-Log); auf der gelöteten Platine noch belegt → umlöten |
+| D7 | 17 | KNX RX |
 | D8 | 19 | Taster 2 gegen GND, `INPUT_PULLUP` |
 | D9 | 20 | LED 2 (Lampe 2), 220 Ω gegen GND |
-| D10 | 18 | frei (Reserve) |
+| D10 | 18 | KNX TX (`setPins(D7, D10)`) |
 
 RESET/SAVE gegenüber dem 23.11. getauscht (Florian, 24.11.). Versorgung vom Bus geplant: BCU-Pin 1
 (5 V) → XIAO 5V/VBUS; bei Test 3 muss der XIAO an USB hängen, sonst geht er mit aus.
