@@ -45,6 +45,21 @@ void test_ncn5130_never_sends_tpuart2_opcode(void) {
 	}
 }
 
+// Known answer from the bench (01.12.2026): writing 0x74 / 0x60 back brought DC2 and its 5 V
+// output back. The register numbers sit in the low bits of 0x28 — never 0x28 itself, which
+// would be the watchdog register.
+void test_restore_analog_registers(void) {
+	uint8_t out[NCN5130_RESTORE_ANALOG_LEN] = { 0 };
+	TEST_ASSERT_EQUAL_UINT8(4, buildRestoreAnalogRegisters(out));
+	const uint8_t expected[] = { 0x29, 0x74, 0x2A, 0x60 };
+	TEST_ASSERT_EQUAL_UINT8_ARRAY(expected, out, 4);
+}
+
+// The restored AnaCtrl0 must have DC2 enabled.
+void test_restored_analog_ctrl0_enables_dc2(void) {
+	TEST_ASSERT_BITS_HIGH(0x20, NCN5130_ANALOG_CTRL0_DEFAULT);
+}
+
 void test_set_address_upper_bounds(void) {
 	uint8_t out[SET_ADDRESS_MAX_LEN] = { 0 };
 	buildSetAddress(KnxTransceiver::TpUart2, pa(15, 15, 255), out);
@@ -120,5 +135,7 @@ int main(int, char**) {
 	RUN_TEST(test_answers_never_look_like_a_control_byte);
 	RUN_TEST(test_decode_system_status);
 	RUN_TEST(test_timing);
+	RUN_TEST(test_restore_analog_registers);
+	RUN_TEST(test_restored_analog_ctrl0_enables_dc2);
 	return UNITY_END();
 }

@@ -23,7 +23,7 @@ VBUS) fail to start without USB, intermittently ("works once, then not"), with B
   `begin()` still work, and the `U_Reset` in `begin()` does **not** clear it.
 - Registers in the 12 V state vs. datasheet reset values:
   - 0x01 AnaCtrl0: **0xD3** (DC2EN = 0) instead of 0x74
-  - 0x02 AnaCtrl1: **0x14** (VDD2/V20V monitors in SAVEB enabled, ANAOUT = VFILT) instead of 0x60
+  - 0x02 AnaCtrl1: **0x14** (V20V and VDD2 monitors now in SAVEB, VFILT monitor taken out, ANAOUT = VFILT) instead of 0x60
   - 0x00 watchdog 0x0F unchanged, 0x05 revision 0xAC
 - Writing 0x74 / 0x60 back (`U_IntRegWr` 0x29/0x2A) at 16:50:20: status 0xFB at once, and
   pin 1 back to **5 V** (Florian, multimeter).

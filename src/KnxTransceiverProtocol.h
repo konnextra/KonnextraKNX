@@ -33,6 +33,15 @@ namespace KnxTransceiverProtocol {
 	constexpr uint8_t TPUART2_SET_ADDRESS   = 0x28;   // + hi, lo
 	constexpr uint8_t NCN5130_SET_ADDRESS   = 0xF1;   // + hi, lo, dummy
 	constexpr uint8_t NCN5130_SYSTEMSTAT    = 0x0D;   // answered by 0x4B + status byte
+	constexpr uint8_t NCN5130_INT_REG_WR    = 0x28;   // | register address, + data byte
+
+	// NCN5130 analog control registers and their datasheet reset values. AnaCtrl0 holds
+	// DC2EN (bit 5): cleared, the chip's DC2 (5 V) output is off.
+	constexpr uint8_t NCN5130_REG_ANALOG_CTRL0     = 0x01;
+	constexpr uint8_t NCN5130_REG_ANALOG_CTRL1     = 0x02;
+	constexpr uint8_t NCN5130_ANALOG_CTRL0_DEFAULT = 0x74;
+	constexpr uint8_t NCN5130_ANALOG_CTRL1_DEFAULT = 0x60;
+	constexpr uint8_t NCN5130_RESTORE_ANALOG_LEN   = 4;
 
 	//---- Chip -> host ----
 	constexpr uint8_t U_RESET_IND            = 0x03;
@@ -62,6 +71,14 @@ namespace KnxTransceiverProtocol {
 	// Writes the set-address command for chip into out (SET_ADDRESS_MAX_LEN bytes) and
 	// returns its length: 3 for the TP-UART2, 4 for the NCN5130.
 	uint8_t buildSetAddress(KnxTransceiver chip, PhysicalAddress address, uint8_t* out);
+
+	// Writes the two U_IntRegWr commands that put the NCN5130 analog control registers back to
+	// their reset values into out (NCN5130_RESTORE_ANALOG_LEN bytes) and returns the length.
+	// Needed because a host's boot messages on the chip's RXD can rewrite them: a single byte
+	// 0x28..0x2F plus any byte is a register write, and one observed result was DC2 switched
+	// off (AnaCtrl0 0xD3) with a register reset not clearing it. NCN5130 only — on a TP-UART2
+	// 0x28 sets the physical address.
+	uint8_t buildRestoreAnalogRegisters(uint8_t* out);
 
 	// Bring-up timing per chip. The NCN5130 answers a reset only after 40 bit times of
 	// bus silence, so it gets a far wider window than the TP-UART2.

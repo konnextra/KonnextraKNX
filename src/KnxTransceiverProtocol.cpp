@@ -27,6 +27,14 @@ uint8_t buildSetAddress(KnxTransceiver chip, PhysicalAddress address, uint8_t* o
 	return 4;
 }
 
+uint8_t buildRestoreAnalogRegisters(uint8_t* out) {
+	out[0] = (uint8_t)(NCN5130_INT_REG_WR | NCN5130_REG_ANALOG_CTRL0);
+	out[1] = NCN5130_ANALOG_CTRL0_DEFAULT;
+	out[2] = (uint8_t)(NCN5130_INT_REG_WR | NCN5130_REG_ANALOG_CTRL1);
+	out[3] = NCN5130_ANALOG_CTRL1_DEFAULT;
+	return NCN5130_RESTORE_ANALOG_LEN;
+}
+
 uint16_t resetTimeoutMs(KnxTransceiver chip) {
 	// NCN5130: ~8 ms reset, then at least 40 Tbit of silence before U_Reset.ind,
 	// plus headroom for a busy bus. TP-UART2: the window verified on hardware.

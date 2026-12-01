@@ -98,16 +98,15 @@ void setup() {
 	// touches the GPIO matrix and needs no started UART, and begin() reads the assignment
 	// back rather than overriding it.
 	//
-	// Arguments are (rx, tx), and the order is deliberate: the pre-injection bring-up read
-	// `uart.begin(baud, SERIAL_8E1, txPin, rxPin)` with txPin = D7 and rxPin = D6, while the
-	// ESP32 signature is begin(baud, config, rxPin, txPin) — the two were passed swapped.
-	// Since that code was hardware-verified, the wiring that actually works is RX = D7 and
-	// TX = D6. Do not "fix" this to (D6, D7) without re-measuring the board.
+	// Arguments are (rx, tx): RX = D7, TX = D10. TX must not be D6: that is GPIO16, UART0 TX,
+	// where the ROM prints its boot log at every reset. On an NCN5130 that log rewrote the
+	// analog registers and switched DC2 off (bench, 01.12.2026). Rigs wired with TX on D6
+	// need the wire moved to D10.
 	//
-	// Guarded on the board, not the architecture: D6/D7 are XIAO pin aliases that do not
+	// Guarded on the board, not the architecture: D7/D10 are XIAO pin aliases that do not
 	// exist on a WROOM, and they are `static const uint8_t`, so #ifdef cannot see them.
 #if defined(ARDUINO_XIAO_ESP32C6)
-	knxPort.setPins(D7, D6);
+	knxPort.setPins(D7, D10);
 #endif
 
 	// begin() brings up the UART and hands the physical address to the transceiver.

@@ -28,7 +28,7 @@
 #define PIN_BUTTON_LEFT     D3        // swap the two button pins if they are mirrored
 #define PIN_BUTTON_RIGHT    D8
 #define PIN_LED_2           D9
-#define PIN_KNX_TX          D6
+#define PIN_KNX_TX          D10       // not D6: the ROM prints its boot log there
 #define PIN_KNX_RX          D7
 
 //---- Timing ----
